@@ -2,11 +2,6 @@
 
 A backend-configurable form engine built on .NET 10 / ASP.NET Core. Every field — label, input type, validation rule, default value, dropdown options — is driven by database configuration and fetched by the frontend at runtime. Adding or changing a field requires only a config/DB change, never a frontend redeploy.
 
-- [ ] **Auto-migrate on startup.** Migrations were run manually during development. Add the snippet below to `Program.cs` so a fresh clone gets its schema automatically — otherwise the evaluator's database will be empty.
-- [ ] **Check the connection string key name.** `docker-compose.yml` overrides `ConnectionStrings:DefaultConnection`. If your `appsettings.json` uses a different key, update that line in `docker-compose.yml` to match.
-- [ ] **Check for `dotnet user-secrets`.** If the JWT signing key or connection string live in user-secrets rather than `appsettings.json`, they won't be in the repo or the Docker image at all. Move any value the app needs at runtime into `appsettings.json` (fine for a take-home eval) or add it as an environment variable in `docker-compose.yml`.
-- [ ] **Note your login flow** in the [Authentication](#authentication) section below — how the evaluator gets a JWT (seeded user vs. register endpoint).
-
 ## Tech Stack
 
 - .NET 10 / ASP.NET Core Web API
@@ -22,10 +17,15 @@ A backend-configurable form engine built on .NET 10 / ASP.NET Core. Every field 
 **Prerequisites:** [Docker Desktop](https://www.docker.com/products/docker-desktop/) and Git. Nothing else — no .NET SDK, no SQL Server, no Node.
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/saurav-ashu/DynamicFormSystem.git
 cd DynamicFormSystem
 docker compose up --build
 ```
+
+## Use credentials
+Username - admin
+
+Password - Admin@123
 
 First run takes ~30–60 seconds (SQL Server initializing + API building). Once it's up:
 
