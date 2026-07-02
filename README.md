@@ -22,10 +22,14 @@ A backend-configurable form engine built on .NET 10 / ASP.NET Core. Every field 
 **Prerequisites:** [Docker Desktop](https://www.docker.com/products/docker-desktop/) and Git. Nothing else — no .NET SDK, no SQL Server, no Node.
 
 ```bash
-git clone <repo-url>
+git clone https://github.com/saurav-ashu/DynamicFormSystem.git
 cd DynamicFormSystem
 docker compose up --build
 ```
+
+## Use credentials
+Username - admin
+Password - Admin@123
 
 First run takes ~30–60 seconds (SQL Server initializing + API building). Once it's up:
 
