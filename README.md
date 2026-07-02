@@ -29,6 +29,7 @@ docker compose up --build
 
 ## Use credentials
 Username - admin
+
 Password - Admin@123
 
 First run takes ~30–60 seconds (SQL Server initializing + API building). Once it's up:
