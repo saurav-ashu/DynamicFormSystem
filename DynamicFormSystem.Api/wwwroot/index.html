@@ -1,0 +1,46 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dynamic Form System</title>
+    <link rel="stylesheet" href="css/site.css" />
+</head>
+<body>
+    <div class="app-shell">
+
+        <section id="login-section" class="card">
+            <h1 class="app-title">Dynamic Form System</h1>
+            <form id="login-form">
+                <div class="form-field">
+                    <label for="username">Username</label>
+                    <input type="text" id="username" name="username" autocomplete="username" required />
+                </div>
+                <div class="form-field">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" autocomplete="current-password" required />
+                </div>
+                <p id="login-error" class="form-error" role="alert"></p>
+                <button type="submit" class="btn-primary">Log In</button>
+            </form>
+        </section>
+
+        <section id="form-section" class="card hidden">
+            <div class="form-header">
+                <h2 id="section-title"></h2>
+                <button id="logout-btn" class="btn-link" type="button">Log out</button>
+            </div>
+
+            <div id="form-status" class="form-status hidden" role="status"></div>
+
+            <form id="dynamic-form" novalidate>
+                <div id="fields-container" class="fields-grid"></div>
+                <button type="submit" id="submit-btn" class="btn-primary" disabled>Submit</button>
+            </form>
+        </section>
+
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
